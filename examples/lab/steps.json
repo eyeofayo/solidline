@@ -1,0 +1,262 @@
+[
+ {
+  "shot": "rest",
+  "audit": true,
+  "lines": true,
+  "frame": true
+ },
+ {
+  "click": {
+   "kind": "book"
+  }
+ },
+ {
+  "wait": 900
+ },
+ {
+  "shot": "book",
+  "audit": true
+ },
+ {
+  "update": {
+   "helper": {
+    "model": "qwen3:14b"
+   },
+   "exercise": "facts",
+   "writing": true,
+   "book": true
+  }
+ },
+ {
+  "click": {
+   "kind": "helper"
+  }
+ },
+ {
+  "wait": 2600
+ },
+ {
+  "shot": "helper-writing",
+  "audit": true
+ },
+ {
+  "update": {
+   "writing": false,
+   "lessons": 24,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "wait": 3000
+ },
+ {
+  "shot": "tray-cards",
+  "audit": true
+ },
+ {
+  "wait": 1200
+ },
+ {
+  "update": {
+   "stage": "train",
+   "notes": {
+    "attention": 0.6,
+    "reached": [
+     "query",
+     "value"
+    ],
+    "rank": 16,
+    "change": {
+     "query": {
+      "mean": 0.4,
+      "layers": [
+       0.1,
+       0.2,
+       0.5,
+       0.4
+      ]
+     },
+     "value": {
+      "mean": 0.2,
+      "layers": [
+       0.05,
+       0.1,
+       0.3,
+       0.2
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "wait": 2800
+ },
+ {
+  "shot": "trained",
+  "audit": true,
+  "lines": true
+ },
+ {
+  "click": {
+   "kind": "cabinet",
+   "index": 0
+  }
+ },
+ {
+  "wait": 1200
+ },
+ {
+  "shot": "bench",
+  "audit": true
+ },
+ {
+  "click": {
+   "kind": "drawer",
+   "index": 2
+  }
+ },
+ {
+  "wait": 1600
+ },
+ {
+  "shot": "frame-open",
+  "audit": true,
+  "lines": true
+ },
+ {
+  "click": {
+   "kind": "folder",
+   "index": 0
+  }
+ },
+ {
+  "wait": 1600
+ },
+ {
+  "shot": "folder-fanned",
+  "audit": true
+ },
+ {
+  "hover": {
+   "kind": "file",
+   "index": 0
+  }
+ },
+ {
+  "wait": 500
+ },
+ {
+  "shot": "pane-pointed"
+ },
+ {
+  "click": {
+   "kind": "file",
+   "index": 0
+  }
+ },
+ {
+  "wait": 900
+ },
+ {
+  "shot": "pane-film",
+  "audit": true,
+  "lines": true
+ },
+ {
+  "back": true
+ },
+ {
+  "back": true
+ },
+ {
+  "home": true
+ },
+ {
+  "wait": 1200
+ },
+ {
+  "update": {
+   "isles": {
+    "helper": [
+     0,
+     60
+    ],
+    "exam": [
+     40,
+     -30
+    ]
+   }
+  }
+ },
+ {
+  "wait": 1500
+ },
+ {
+  "shot": "isles-moved",
+  "audit": true
+ },
+ {
+  "update": {
+   "stage": "exam",
+   "exam": {
+    "tests": [
+     {
+      "name": "Kept-back questions",
+      "before": 20,
+      "after": 85
+     },
+     {
+      "name": "Things it knew",
+      "before": 93,
+      "after": 87
+     }
+    ]
+   }
+  }
+ },
+ {
+  "wait": 2800
+ },
+ {
+  "shot": "exam",
+  "audit": true
+ },
+ {
+  "drag": {
+   "from": {
+    "kind": "handle"
+   },
+   "to": {
+    "kind": "stack",
+    "index": 1
+   }
+  },
+  "pause": 500
+ },
+ {
+  "release": true
+ },
+ {
+  "wait": 1200
+ },
+ {
+  "shot": "exam-after"
+ },
+ {
+  "phone": true
+ },
+ {
+  "shot": "phone",
+  "frame": true
+ }
+]

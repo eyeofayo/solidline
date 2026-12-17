@@ -1,0 +1,29 @@
+[
+ {
+  "click": {
+   "kind": "cabinet",
+   "index": 1
+  }
+ },
+ {
+  "wait": 1100
+ },
+ {
+  "click": {
+   "kind": "drawer",
+   "index": 14
+  }
+ },
+ {
+  "wait": 1400
+ },
+ {
+  "click": {
+   "kind": "folder",
+   "index": 1
+  }
+ },
+ {
+  "wait": 1800
+ }
+]

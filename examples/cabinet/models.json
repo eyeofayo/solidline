@@ -1,0 +1,6 @@
+{
+  "qwen3:8b": { "model": "qwen3:8b", "params": 8190735360, "blocks": 36, "width": 4096, "ffn": 12288, "heads": 32, "kv": 8, "vocab": 151936, "ctx": 40960 },
+  "qwen3.5:27b": { "model": "qwen3.5:27b", "params": 26895998464, "blocks": 64, "width": 5120, "ffn": 17408, "heads": 24, "kv": 4, "ctx": 262144 },
+  "gpt-oss:20b": { "model": "gpt-oss:20b", "params": 20914757184, "blocks": 24, "width": 2880, "ffn": 2880, "heads": 64, "kv": 8, "ctx": 131072, "experts": 32, "used": 4 },
+  "llama3.2:3b": { "model": "llama3.2:3b", "params": 3212749888, "blocks": 28, "width": 3072, "ffn": 8192, "heads": 24, "kv": 8, "ctx": 131072 }
+}

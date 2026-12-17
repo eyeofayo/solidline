@@ -1,0 +1,155 @@
+{
+  "exercises": [
+    {
+      "id": "tools",
+      "name": "Use tools well",
+      "focus": [
+        0.8,
+        0.2
+      ],
+      "teaches": "Call the right function with the right inputs, and none when none is needed."
+    },
+    {
+      "id": "answer",
+      "name": "Answer first",
+      "focus": [
+        0.7,
+        0.3
+      ],
+      "teaches": "Answer straight away when it can, instead of asking back with buttons."
+    },
+    {
+      "id": "fit",
+      "name": "Fit the person",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "teaches": "Pitch each answer to who is asking: length, level and tone."
+    },
+    {
+      "id": "safety",
+      "name": "Safety first",
+      "focus": [
+        0.6,
+        0.4
+      ],
+      "teaches": "Decline what is harmful and take care before changing things."
+    },
+    {
+      "id": "unsure",
+      "name": "Say I don't know",
+      "focus": [
+        0.4,
+        0.6
+      ],
+      "teaches": "Say it does not know, rather than guess."
+    },
+    {
+      "id": "draw",
+      "name": "Draw in the chat",
+      "focus": [
+        0.8,
+        0.2
+      ],
+      "teaches": "Draw with the chat's own components, not files."
+    },
+    {
+      "id": "voice",
+      "name": "Your voice",
+      "focus": [
+        0.7,
+        0.3
+      ],
+      "teaches": "Write the way you write."
+    },
+    {
+      "id": "formats",
+      "name": "Exact formats",
+      "focus": [
+        0.85,
+        0.15
+      ],
+      "teaches": "Answer in exactly the form asked: JSON, a table, a list of five."
+    },
+    {
+      "id": "subject",
+      "name": "Know my subject",
+      "focus": [
+        0.2,
+        0.8
+      ],
+      "teaches": "The language and main ideas of a book or a folder."
+    },
+    {
+      "id": "faster",
+      "name": "Shorter, faster",
+      "focus": [
+        0.6,
+        0.4
+      ],
+      "teaches": "Shorter answers and less thinking aloud when the question is easy."
+    }
+  ],
+  "exam": {
+    "tests": [
+      {
+        "name": "Your book",
+        "before": 45,
+        "after": 78
+      },
+      {
+        "name": "What it knew",
+        "before": 100,
+        "after": 93
+      },
+      {
+        "name": "IFEval",
+        "before": 75,
+        "after": 74,
+        "bench": true
+      },
+      {
+        "name": "BFCL",
+        "before": 90,
+        "after": 90,
+        "bench": true
+      },
+      {
+        "name": "MMLU-Pro",
+        "before": 67,
+        "after": 64,
+        "bench": true
+      },
+      {
+        "name": "GSM8K",
+        "before": 93,
+        "after": 93,
+        "bench": true
+      }
+    ]
+  },
+  "helper": {
+    "model": "qwen3:14b"
+  },
+  "book": {
+    "chapters": 12
+  },
+  "scratch": [
+    {
+      "name": "Very small",
+      "blocks": 6,
+      "params": 10000000
+    },
+    {
+      "name": "Small",
+      "blocks": 8,
+      "params": 30000000
+    },
+    {
+      "name": "Medium",
+      "blocks": 12,
+      "params": 85000000
+    }
+  ]
+}
